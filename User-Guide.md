@@ -110,6 +110,7 @@ To sort the students click on the "Sort Students"-button. This makes the server 
 - A schedule to plan which teacher supervises which project at what time
 - An attendance list for each project where teachers can mark students as absent, sick or present
 - A dashboard to get a quick overview of open tasks, assigned projects and upcoming events
+- Settings where admins can activate and deactivate the different tools depending on the needs of their school
 
 
 
