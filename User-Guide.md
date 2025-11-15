@@ -14,6 +14,7 @@ This guide is supposed to give you an overview of all functionalities and how to
 | Gain overview via Dashboard | TBD |
 | Export Overviews as pdf | TBD |
 | Export schedule as ics (calendar events) | TBD |
+| German Localization | TBD |
 
 # Functionalities
 
@@ -97,7 +98,7 @@ While registrations are open you can see how many students are interested in eac
 
 4. Sort the students
 
-To sort the students click on the "Sort Students"-button. This makes the server sort all the students by their preferences trying to ensure all students get one of their preferences and as many as possible their number 1. Afterwarhttps://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_registration-aftersorting.pngds it will look like this:
+To sort the students click on the "Sort Students"-button. This makes the server sort all the students by their preferences trying to ensure all students get one of their preferences and as many as possible their number 1. Afterwards it will look like this:
 
 ![Projectlist after sorting](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_registration-aftersorting.png)
 
