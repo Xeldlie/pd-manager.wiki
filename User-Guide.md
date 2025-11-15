@@ -1,8 +1,6 @@
-# User Guide
-
 This guide is supposed to give you an overview of all functionalities and how to use them.
 
-## List of planned and implemented functionalities
+# List of planned and implemented functionalities
 
 | Functionality | Status |
 | --- | --- |
@@ -17,9 +15,9 @@ This guide is supposed to give you an overview of all functionalities and how to
 | Export Overviews as pdf | TBD |
 | Export schedule as ics (calendar events) | TBD |
 
-## Functionalities
+# Functionalities
 
-### Login
+## Login
 
 Before you can access the manager, they have to sign in via the login-form:
 
@@ -29,7 +27,7 @@ Currently there is no way to register on the website, you need to be added direc
 
 It's planned to later have registrations be possible but have an admin confirm new registrations via mail.
 
-### Navigation
+## Navigation
 
 After login you are redirected to your dashboard and from there can navigate to the different pages using the sidebar and a drop-down menu in the top-right-corner:
 
@@ -39,13 +37,13 @@ After login you are redirected to your dashboard and from there can navigate to 
 
 ![Profile Navigation](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_navigations-profile.png)
 
-### Projects
+## Projects
 
 Projects are at the center of this application. You can create new projects, update existing projects and sort students depending on preferences.
 
 The current implementation includes the ability to create new projects, get a quick overview of the existing ones and let students select and update preferences.
 
-#### Overview
+### Overview
 
 On the overview you get a table with all existing projects, to see more information you can click on a project in the list which will open a page with the details of the selected project (detail-page not yet implemented).
 
@@ -53,7 +51,7 @@ Additionally you can manage the [sorting of students](#sort-students) here and [
 
 ![Project Overview](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_overviews-projects.png)
 
-#### Add new Project
+### Add new Project
 
 To add a new project you need to press the button in the overview. This opens the following window:
 
@@ -69,7 +67,7 @@ Planned fields that haven't yet been implemented are the following:
 - External People
 - Costs for students
 
-#### Sort Students
+### Sort Students
 
 To sort students you need to follow a couple steps:
 
@@ -103,7 +101,7 @@ To sort the students click on the "Sort Students"-button. This makes the server 
 
 ![Projectlist after sorting](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_registration-aftersorting.png)
 
-## What is planned
+# What is planned
 
 - Teachers are able to add and remove students from their projects
 - If a project is cancelled the students can be redistributed automatically or manually
