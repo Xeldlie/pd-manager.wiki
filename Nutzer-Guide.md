@@ -1,4 +1,8 @@
-Dieser Guide soll eine Übersicht über alle Funktionalitäten des Managers geben.
+Dieser Guide soll eine Übersicht über alle Funktionalitäten des Projekttage-Managers geben.
+
+# Beschreibung
+
+Dieses Tool soll Lehrkräfte bei der Organisation und Planung von Projekttagen unterstützen. Aktuell befindet es sich in einer Prototyp-Phase, in der ein Großteil der geplanten Funktionalitäten noch nicht implementiert wurden. In der unteren Liste bekommen Sie eine kurze Übersicht aller geplanter und existierender Funktionen.
 
 # Liste geplanter und implementierter Funktionalitäten
 
@@ -8,7 +12,7 @@ Dieser Guide soll eine Übersicht über alle Funktionalitäten des Managers gebe
 | [Login](#login) | Fertig |
 | [Navigation](#navigation) | Fertig |
 | [Projekte erstellen und aktualisieren](#projekte) | WIP |
-| [Schüler in Projekte sortieren](#schülerinnen-sortieren) | WIP |
+| [Schüler in Projekte einteilen](#schülerinnen-einteilen) | WIP |
 | Kalender erstellen und aktualisieren | TBD |
 | Aufgaben erstellen und aktualisieren | TBD |
 | Ein Dashboard um eine schnelle Übersicht zu bekommen | TBD |
@@ -40,7 +44,9 @@ Nach dem Login wird man zu dem Dashboard weitergeleitet von welchem man dann zu 
 
 ## Projekte
 
-Projekte sind der Fokus dieser Anwendung. Es können neue Projekte erstellt, Existierende aktualisiert und Schüler:innen abhängig von ihren Präferenzen sortiert werden.
+Projekte sind Veranstaltungen, die im Rahmen von Projekttagen an einer Schule angeboten werden.
+
+In dieser Anwendung können neue Projekte erstellt, existierende Projekte aktualisiert und Schüler:innen abhängig von ihren Präferenzen eingeteilt werden.
 
 Die aktuelle Implementation beinhaltet die Möglichkeiten neue Projekte zu erstellen, eine Übersicht aller existierender Projekte zu bekommen und Schüler Präferenzen auswählen zu lassen.
 
@@ -48,7 +54,7 @@ Die aktuelle Implementation beinhaltet die Möglichkeiten neue Projekte zu erste
 
 Auf der Übersicht findet man eine Tabelle mit allen existierenden Projekten. Um mehr Informationen zu sehen kann man auf ein Projekt in der Liste klicken. Dies öffnet eine Seite mit Details des ausgewählten Projekts (Detailseite noch nicht implementiert).
 
-Zusätzlich kann hier die [Sortierung von Schüler:innen](#schülerinnen-sortieren) gemanaged werden und [neue Projekte](#neues-projekt-erstellen) erstellt werden.
+Zusätzlich kann hier die [Einteilung von Schüler:innen](#schülerinnen-einteilen) gemanaged werden und [neue Projekte](#neues-projekt-erstellen) erstellt werden.
 
 ![Project Overview](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_overviews-projects.png)
 
@@ -60,17 +66,17 @@ Um ein neues Projekt zu erstellen muss man den Knopf in der Übersicht klicken. 
 
 ![Add Teacher to Project](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_add-project.png)
 
-Es muss ein Raum gewählt werden, in dem das Projekt normalerweise stattfindet. Zusätzlich muss man dem Projekt mindestens einen oder mehr Lerkräfte zuweisen.
+Es muss ein Raum gewählt werden, in welchem das Projekt normalerweise stattfindet. Zusätzlich muss man dem Projekt mindestens eine Lerkraft zuweisen.
 
-Folgende Felder sind geplant aber noch nicht implementiert:
+Folgende Felder sind geplant, aber noch nicht implementiert:
 - Mindestzahl an Schüler:innen
 - Voraussetzungen zur Teilnahme
 - Externe Personen
 - Kosten für Schüler:innen
 
-### Schüler:innen sortieren
+### Schüler:innen einteilen
 
-Folgende Schritte beschreiben die Sortierung von Schüler:innen:
+Folgende Schritte beschreiben die Einteilung von Schüler:innen:
 
 1. Registrierung öffnen
 
@@ -93,13 +99,13 @@ Sollte ein:e Schüler:in den Zugangscode vergessen, kann der Admin diesen Code i
 
 3. Registrierung schließen
 
-Während die Registrierung geöffnet ist kann man sehen wieviele Schüler:innen an welchen Projekten interessiert sind. Um Schüler:innen dann zu sortieren muss man die Registierung über den "Close Registration"-Knopf schließen.
+Während die Registrierung geöffnet ist, kann man sehen wieviele Schüler:innen an welchen Projekten interessiert sind. Um Schüler:innen dann in Projekte einteilen zu können, muss man die Registierung über den "Close Registration"-Knopf schließen.
 
 ![Projectlist during registration](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_registration-projectlist.png)
 
-4. Schüler:innen sortieren
+4. Schüler:innen einteilen
 
-Um die Schüler:innen zu sortieren muss man nun den "Sort Students"-Knopf klicken. Dieser sendet ein Signal an den Server der dann automatisch die Schüler:innen abhängig von ihren Präferenzen sortiert. Nach der Sortierung sieht die Übersichtseite wie folgt aus:
+Um die Schüler:innen einzuteilen muss man nun den "Sort Students"-Knopf klicken. Dieser sendet ein Signal an den Server der dann automatisch die Schüler:innen abhängig von ihren Präferenzen einteilt. Nach der Einteilung sieht die Übersichtseite wie folgt aus:
 
 ![Projectlist after sorting](https://github.com/Xeldlie/pd-manager/blob/main/wiki-images/user-guide/pt_registration-aftersorting.png)
 
@@ -113,3 +119,5 @@ Um die Schüler:innen zu sortieren muss man nun den "Sort Students"-Knopf klicke
 - Eine Anwesenheitsliste für jedes Projekt, in welcher Lehrkräfte Schüler:innen als abwesend, krank oder anwesend markieren können
 - Ein Dashboard um eine schnelle Übersicht über offene Aufgabe, eigene Projekte und die nächsten Veranstaltungen zu bekommen
 - Einstellungen in denen Admins die verschiedenen Tools (Kalender, Aufgabenliste, ...) aktivieren und deaktivieren können
+
+Bei Fragen, Anmerkungen, etc. kontaktieren Sie gerne ct276@stud.uni-heidelberg.de
