@@ -12,7 +12,7 @@ Dieses Tool soll Lehrkräfte bei der Organisation und Planung von Projekttagen u
 | [Login](#login) | Fertig |
 | [Navigation](#navigation) | Fertig |
 | [Projekte erstellen und aktualisieren](#projekte) | WIP |
-| [Schüler in Projekte einteilen](#schülerinnen-einteilen) | WIP |
+| [Schüler:innen in Projekte einteilen](#schülerinnen-einteilen) | WIP |
 | Kalender erstellen und aktualisieren | TBD |
 | Aufgaben erstellen und aktualisieren | TBD |
 | Ein Dashboard um eine schnelle Übersicht zu bekommen | TBD |
@@ -48,7 +48,7 @@ Projekte sind Veranstaltungen, die im Rahmen von Projekttagen an einer Schule an
 
 In dieser Anwendung können neue Projekte erstellt, existierende Projekte aktualisiert und Schüler:innen abhängig von ihren Präferenzen eingeteilt werden.
 
-Die aktuelle Implementation beinhaltet die Möglichkeiten neue Projekte zu erstellen, eine Übersicht aller existierender Projekte zu bekommen und Schüler Präferenzen auswählen zu lassen.
+Die aktuelle Implementation beinhaltet die Möglichkeiten neue Projekte zu erstellen, eine Übersicht aller existierender Projekte zu bekommen und Schüler:innen Präferenzen auswählen zu lassen.
 
 ### Übersicht
 
