@@ -111,6 +111,7 @@ Um die Schüler:innen einzuteilen, muss man nun den "Sort Students"-Knopf klicke
 
 # Was ist noch geplant:
 
+- Die Administratoren können die Anzahl an Präferenzen, die Schüler:innen angeben können, manuell festlegen (min. 3)
 - Lehrkräfte können Schüler:innen von ihrem Projekt entfernen und hinzufügen
 - Wenn ein Projekt nicht stattfinden kann, können Schüler:innen automatisch oder manuell neu verteilt werden
 - Lehrkräfte können Listen erstellen, um Notizen für ihre Projekte zu machen
